@@ -1,0 +1,45 @@
+ID Subcategoria;Subcategoria do Produto;ID Categoria
+42;Geladeira;8
+43;Microondas;8
+44;Chaleita Elétrica;8
+45;Maquina de Café;8
+46;Lâmpada;8
+47;Ar Condicionado;8
+48;Ventilador;8
+1;Aparelho de Som;1
+2;Gravador;1
+3;Rádio;1
+4;Caneta Gravadora;1
+5;Fone de Ouvido;1
+6;Fone de Ouvido Bluetooth;1
+7;Alto Falante;1
+8;Acessórios de Audio;1
+9;Televisão;2
+10;DVD;2
+11;Home Theater;2
+13;Sistema Audivisual para Carro;2
+14;Acessórios de TV e Áudio;2
+15;Laptop;3
+16;Netbook;3
+17;Desktop;3
+18;Monitor;3
+19;Projetor;3
+20;Impressora, Scanner & Fax;3
+21;Configuração e Serviço de Informática;3
+22;Acessório para Computador;3
+23;Câmera Digital;4
+24;Câmera Digital SLR;4
+25;Filmadora;4
+27;Câmera e Filmadora;4
+28;Acessório para Câmera;4
+29;Telefone para Casa & Escritório;5
+31;Smartphone;5
+32;Tablet;5
+33;Acessórios para Telefone & Tablet;5
+34;CD Música;6
+35;Filme DVD;6
+36;Audiobook;6
+38;CD Jogo;7
+39;Jogo Download;7
+40;Acessório para Jogo;7
+41;Lavadora e Secadora;8

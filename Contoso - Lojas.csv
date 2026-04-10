@@ -1,0 +1,307 @@
+ID Loja;ID Localidade;Tipo da Loja;Nome da Loja;Status;Quantidade Colaboradores;Tamanho
+1;693;Loja;Loja Contoso Seattle No.1 ;Ativa;17.0;462
+2;693;Loja;Loja Contoso Seattle No.2 ;Ativa;25.0;700
+3;856;Loja;Loja Contoso Kennewick ;Ativa;26.0;680
+4;424;Loja;Loja Contoso Bellevue ;Ativa;19.0;455
+5;677;Loja;Loja Contoso Redmond ;Ativa;33.0;560
+6;575;Loja;Loja Contoso Yakima ;Ativa;47.0;1125
+7;838;Loja;Loja Contoso Granger ;Ativa;22.0;500
+8;935;Loja;Loja Contoso Sunnyside ;Ativa;17.0;460
+9;941;Loja;Loja Contoso Toppenish ;Ativa;25.0;700
+10;947;Loja;Loja Contoso Wapato ;Ativa;25.0;700
+11;813;Loja;Loja Contoso Cle Elum ;Ativa;26.0;680
+13;930;Loja;Loja Contoso Snoqualmie ;Ativa;33.0;560
+14;825;Loja;Loja Contoso Fall City ;Ativa;47.0;1125
+15;678;Loja;Loja Contoso Renton ;Ativa;22.0;500
+16;627;Loja;Loja Contoso Everett ;Ativa;17.0;462
+17;551;Loja;Loja Contoso Spokane ;Ativa;25.0;700
+18;944;Loja;Loja Contoso Veradale ;Ativa;26.0;680
+20;824;Loja;Loja Contoso Englewood ;Ativa;33.0;560
+21;950;Loja;Loja Contoso Wheat Ridge ;Ativa;47.0;1125
+22;571;Loja;Loja Contoso Westminster ;Ativa;22.0;500
+23;836;Loja;Loja Contoso Grand Junction ;Ativa;17.0;460
+24;887;Loja;Loja Contoso New Castle ;Ativa;25.0;700
+25;839;Loja;Loja Contoso Greeley  No.1 ;Ativa;25.0;700
+26;867;Loja;Loja Contoso Loveland ;Ativa;26.0;680
+27;859;Loja;Loja Contoso Lafayette ;Ativa;19.0;455
+28;809;Loja;Loja Contoso Castle Rock ;Ativa;33.0;560
+30;829;Loja;Loja Contoso Fort Collins ;Ativa;22.0;500
+31;839;Loja;Loja Contoso Greeley No.2 ;Ativa;17.0;462
+32;877;Loja;Loja Contoso Milliken ;Ativa;25.0;700
+33;799;Loja;Loja Contoso Berthoud ;Ativa;26.0;680
+34;818;Loja;Loja Contoso Denver No.1 ;Ativa;26.0;680
+35;818;Loja;Loja Contoso Denver No.2 ;Ativa;19.0;455
+36;818;Loja;Loja Contoso Denver No.3 ;Ativa;33.0;560
+37;803;Loja;Loja Contoso Boulder ;Ativa;47.0;1125
+38;940;Loja;Loja Contoso Thornton ;Ativa;22.0;500
+39;865;Loja;Loja Contoso Littleton ;Ativa;17.0;462
+40;790;Loja;Loja Contoso Aurora ;Ativa;25.0;700
+41;904;Loja;Loja Contoso Parker ;Ativa;26.0;680
+42;840;Loja;Loja Contoso Green Bay ;Ativa;19.0;455
+43;786;Loja;Loja Contoso Appleton ;Ativa;33.0;560
+44;874;Loja;Loja Contoso Menasha ;Ativa;47.0;1125
+45;901;Loja;Loja Contoso Oshkosh ;Ativa;22.0;500
+46;827;Loja;Loja Contoso Fond du Lac ;Ativa;17.0;460
+47;878;Loja;Loja Contoso Milwaukee No.1 ;Ativa;25.0;700
+49;878;Loja;Loja Contoso Milwaukee No.3 ;Ativa;26.0;680
+50;949;Loja;Loja Contoso Waukesha No.1 ;Ativa;19.0;455
+51;918;Loja;Loja Contoso Racine No.1 ;Ativa;33.0;560
+52;806;Loja;Loja Contoso Burlington ;Ativa;47.0;1125
+53;821;Loja;Loja Contoso East Troy ;Ativa;22.0;500
+54;949;Loja;Loja Contoso Waukesha No.2 ;Ativa;17.0;462
+55;835;Loja;Loja Contoso Germantown ;Ativa;25.0;700
+57;913;Loja;Loja Contoso Port Washington ;Ativa;26.0;680
+58;928;Loja;Loja Contoso Sheboygan ;Ativa;19.0;455
+59;871;Loja;Loja Contoso Manitowoc ;Ativa;33.0;560
+60;870;Loja;Loja Contoso Madison ;Ativa;47.0;1125
+61;898;Loja;Loja Contoso Oregon ;Ativa;22.0;500
+63;822;Loja;Loja Contoso Edgerton ;Ativa;25.0;700
+64;828;Loja;Loja Contoso Fort Atkinson ;Ativa;26.0;680
+65;918;Loja;Loja Contoso Racine No.2 ;Ativa;19.0;455
+66;849;Loja;Loja Contoso Houston No.1 ;Ativa;33.0;560
+67;849;Loja;Loja Contoso Houston No.2 ;Ativa;47.0;1125
+68;849;Loja;Loja Contoso Houston No.3 ;Ativa;22.0;500
+69;849;Loja;Loja Contoso Houston No.4 ;Ativa;17.0;460
+70;876;Loja;Loja Contoso Midland ;Ativa;25.0;700
+71;924;Loja;Loja Contoso Russellville ;Ativa;25.0;700
+72;879;Loja;Loja Contoso Minden ;Ativa;26.0;680
+73;929;Loja;Loja Contoso Shreveport ;Ativa;19.0;455
+74;872;Loja;Loja Contoso Marshall ;Ativa;33.0;560
+75;866;Loja;Loja Contoso Longview ;Ativa;47.0;1125
+76;798;Loja;Loja Contoso Beaumont No.1 ;Ativa;22.0;500
+77;897;Loja;Loja Contoso Orange ;Ativa;17.0;462
+78;798;Loja;Loja Contoso Beaumont No.2 ;Ativa;25.0;700
+79;579;Loja;Loja Contoso Baytown ;Ativa;26.0;680
+80;858;Loja;Loja Contoso La Porte ;Ativa;26.0;680
+81;793;Loja;Loja Contoso Bacliff ;Ativa;19.0;455
+82;939;Loja;Loja Contoso Texas City ;Ativa;33.0;560
+83;906;Loja;Loja Contoso Pasadena ;Ativa;47.0;1125
+85;933;Loja;Loja Contoso Spring ;Ativa;17.0;462
+86;791;Loja;Loja Contoso Austin ;Ativa;25.0;700
+87;925;Loja;Loja Contoso San Antonio ;Ativa;26.0;680
+88;453;Loja;Loja Contoso Cedar Park ;Ativa;19.0;455
+89;923;Loja;Loja Contoso Round Rock ;Ativa;33.0;560
+90;815;Loja;Loja Contoso Dallas ;Ativa;47.0;1125
+91;834;Loja;Loja Contoso Georgetown ;Ativa;22.0;500
+92;845;Loja;Loja Contoso Hillsboro ;Ativa;17.0;460
+93;787;Loja;Loja Contoso Arlington ;Ativa;25.0;700
+94;837;Loja;Loja Contoso Grand Prairie ;Ativa;25.0;700
+95;819;Loja;Loja Contoso Desoto ;Ativa;26.0;680
+96;919;Loja;Loja Contoso Richardson ;Ativa;19.0;455
+97;863;Loja;Loja Contoso Lewisville ;Ativa;33.0;560
+98;817;Loja;Loja Contoso Denton ;Ativa;47.0;1125
+99;831;Loja;Loja Contoso Fort Worth ;Ativa;22.0;500
+100;910;Loja;Loja Contoso Plano ;Ativa;17.0;462
+101;875;Loja;Loja Contoso Miami No.1 ;Ativa;17.0;462
+102;875;Loja;Loja Contoso Miami No.2 ;Ativa;25.0;700
+103;853;Loja;Loja Contoso Jacksonville ;Ativa;26.0;680
+104;937;Loja;Loja Contoso Tallahassee No.1 ;Ativa;19.0;455
+105;937;Loja;Loja Contoso Tallahassee No.2 ;Ativa;33.0;560
+107;926;Loja;Loja Contoso Sebring ;Ativa;22.0;500
+108;860;Loja;Loja Contoso Lakeland ;Ativa;17.0;460
+109;830;Loja;Loja Contoso Fort Lauderdale ;Ativa;25.0;700
+110;899;Loja;Loja Contoso Orlando ;Ativa;25.0;700
+111;938;Loja;Loja Contoso Tampa ;Ativa;26.0;680
+113;807;Loja;Loja Contoso Cape Canaveral ;Ativa;33.0;560
+114;782;Loja;Loja Contoso Albany ;Ativa;47.0;1125
+115;890;Loja;Loja Contoso New York No.1 ;Ativa;22.0;500
+116;922;Loja;Loja Contoso Rochester No.1 ;Ativa;17.0;462
+117;890;Loja;Loja Contoso New York No.2 ;Ativa;25.0;700
+118;936;Loja;Loja Contoso Syracuse ;Ativa;26.0;680
+120;911;Loja;Loja Contoso Plattsburgh ;Ativa;33.0;560
+121;804;Loja;Loja Contoso Brooklyn ;Ativa;47.0;1125
+122;902;Loja;Loja Contoso Oswego ;Ativa;22.0;500
+123;852;Loja;Loja Contoso Ithaca ;Ativa;17.0;460
+124;922;Loja;Loja Contoso Rochester No.2 ;Ativa;25.0;700
+125;916;Loja;Loja Contoso Queens ;Ativa;25.0;700
+126;823;Loja;Loja Contoso Elmira ;Ativa;26.0;680
+127;912;Loja;Loja Contoso Poestenkill ;Ativa;19.0;455
+128;943;Loja;Loja Contoso Trenton No.1 ;Ativa;33.0;560
+130;891;Loja;Loja Contoso Newark No.1 ;Ativa;22.0;500
+131;891;Loja;Loja Contoso Newark No.2 ;Ativa;17.0;462
+132;854;Loja;Loja Contoso Jersey City ;Ativa;25.0;700
+133;908;Loja;Loja Contoso Paterson ;Ativa;26.0;680
+134;814;Loja;Loja Contoso Clifton ;Ativa;26.0;680
+135;820;Loja;Loja Contoso East Orange ;Ativa;19.0;455
+136;907;Loja;Loja Contoso Passaic ;Ativa;33.0;560
+137;797;Loja;Loja Contoso Bayonne ;Ativa;47.0;1125
+138;945;Loja;Loja Contoso Vineland ;Ativa;22.0;500
+139;886;Loja;Loja Contoso New Brunswick ;Ativa;17.0;462
+140;842;Loja;Loja Contoso Hackensack ;Ativa;25.0;700
+141;788;Loja;Loja Contoso Atlantic City ;Ativa;26.0;680
+142;880;Loja;Loja Contoso Montclair ;Ativa;19.0;455
+143;847;Loja;Loja Contoso Hoboken ;Ativa;33.0;560
+144;882;Loja;Loja Contoso Morristown ;Ativa;47.0;1125
+145;808;Loja;Loja Contoso Cape May ;Ativa;22.0;500
+146;802;Loja;Loja Contoso Boston ;Ativa;17.0;460
+147;952;Loja;Loja Contoso Worcester No.1 ;Ativa;25.0;700
+149;885;Loja;Loja Contoso New Bedford ;Ativa;26.0;680
+150;789;Loja;Loja Contoso Attleboro ;Ativa;19.0;455
+151;868;Loja;Loja Contoso Lowell ;Ativa;33.0;560
+152;861;Loja;Loja Contoso Leominster ;Ativa;47.0;1125
+153;846;Loja;Loja Contoso Hingham ;Ativa;22.0;500
+154;917;Loja;Loja Contoso Quincy ;Ativa;17.0;462
+155;832;Loja;Loja Contoso Framingham ;Ativa;25.0;700
+156;449;Loja;Loja Contoso Cambridge ;Ativa;26.0;680
+157;931;Loja;Loja Contoso Somerville ;Ativa;26.0;680
+158;844;Loja;Loja Contoso Haverhill ;Ativa;19.0;455
+159;869;Loja;Loja Contoso Lynn ;Ativa;33.0;560
+160;895;Loja;Loja Contoso Northampton ;Ativa;47.0;1125
+161;848;Loja;Loja Contoso Holyoke ;Ativa;22.0;500
+163;826;Loja;Loja Contoso Falmouth ;Ativa;25.0;700
+164;914;Loja;Loja Contoso Provincetown ;Ativa;26.0;680
+165;883;Loja;Loja Contoso Nantucket ;Ativa;19.0;455
+166;795;Loja;Loja Contoso Bangor ;Ativa;33.0;560
+167;796;Loja;Loja Contoso Bar Harbor ;Ativa;47.0;1125
+168;855;Loja;Loja Contoso Kennebunkport ;Ativa;22.0;500
+169;862;Loja;Loja Contoso Lewiston ;Ativa;17.0;460
+170;900;Loja;Loja Contoso Orono ;Ativa;25.0;700
+171;932;Loja;Loja Contoso South Portland ;Ativa;25.0;700
+172;843;Loja;Loja Contoso Hartford ;Ativa;26.0;680
+173;801;Loja;Loja Contoso Bridgeport ;Ativa;19.0;455
+174;948;Loja;Loja Contoso Waterbury ;Ativa;33.0;560
+175;896;Loja;Loja Contoso Old Saybrook ;Ativa;47.0;1125
+176;816;Loja;Loja Contoso Darien ;Ativa;22.0;500
+177;888;Loja;Loja Contoso New Haven ;Ativa;17.0;462
+178;864;Loja;Loja Contoso Litchfield County ;Ativa;25.0;700
+179;889;Loja;Loja Contoso New London ;Ativa;26.0;680
+180;892;Loja;Loja Contoso Norfolk ;Ativa;26.0;680
+181;946;Loja;Loja Contoso Virginia Beach ;Ativa;19.0;455
+182;951;Loja;Loja Contoso Winchester ;Ativa;33.0;560
+183;784;Loja;Loja Contoso Anchorage ;Ativa;47.0;1125
+185;921;Loja;Loja Contoso Roanoke ;Ativa;17.0;462
+186;811;Loja;Loja Contoso Charlottesville ;Ativa;25.0;700
+187;833;Loja;Loja Contoso Fredericksburg ;Ativa;26.0;680
+188;873;Loja;Loja Contoso Martinsville ;Ativa;19.0;455
+189;841;Loja;Loja Contoso Greenville ;Ativa;33.0;560
+190;810;Loja;Loja Contoso Charleston ;Ativa;47.0;1125
+191;785;Loja;Loja Contoso Annapolis ;Ativa;22.0;500
+192;794;Loja;Loja Contoso Baltimore ;Ativa;17.0;460
+193;850;Loja;Loja Contoso Howard ;Ativa;25.0;700
+194;920;Loja;Loja Contoso Ridgely ;Ativa;25.0;700
+195;915;Loja;Loja Contoso Queen Anne's County ;Ativa;26.0;680
+196;905;Loja;Loja Contoso Parkville ;Ativa;19.0;455
+197;792;Loja;Loja Contoso Back River ;Ativa;33.0;560
+198;835;Loja;Loja Contoso North Harford ;Ativa;47.0;1125
+201;506;Loja;Loja Contoso London ;Ativa;17.0;462
+202;748;Loja;Loja Contoso Edinburgh ;Ativa;25.0;700
+203;751;Loja;Loja Contoso Glasgow ;Ativa;26.0;680
+204;576;Loja;Loja Contoso York ;Ativa;78.0;680
+205;742;Loja;Loja Contoso Carlisle ;Ativa;23.0;680
+206;761;Loja;Loja Contoso Manchester ;Ativa;11.0;680
+207;755;Loja;Loja Contoso Lancashire ;Ativa;36.0;680
+208;781;Loja;Loja Contoso West Yorkshire ;Ativa;90.0;680
+209;738;Loja;Loja Contoso Baildon ;Ativa;32.0;680
+210;743;Loja;Loja Contoso Cheshire ;Ativa;;680
+211;774;Loja;Loja Contoso Stockport ;Ativa;34.0;680
+212;651;Loja;Loja Contoso Liverpool ;Ativa;64.0;680
+213;753;Loja;Loja Contoso Knotty Ash ;Ativa;24.0;680
+214;501;Loja;Loja Contoso Leeds ;Ativa;25.0;680
+215;529;Loja;Loja Contoso Paris ;Ativa;12.0;680
+216;762;Loja;Loja Contoso Marseille ;Ativa;13.0;680
+217;759;Loja;Loja Contoso Lyon ;Ativa;15.0;680
+218;777;Loja;Loja Contoso Toulouse ;Ativa;23.0;680
+219;767;Loja;Loja Contoso Nice ;Ativa;32.0;680
+220;766;Loja;Loja Contoso Nantes ;Ativa;11.0;680
+221;775;Loja;Loja Contoso Strasbourg ;Ativa;10.0;630
+222;771;Loja;Loja Contoso Roma ;Ativa;43.0;490
+223;779;Loja;Loja Contoso Venezia ;Ativa;11.0;500
+224;749;Loja;Loja Contoso Firenze ;Ativa;45.0;500
+225;776;Loja;Loja Contoso Torino ;Ativa;24.0;500
+226;763;Loja;Loja Contoso Milan ;Ativa;23.0;500
+227;884;Loja;Loja Contoso Naples ;Ativa;13.0;500
+228;586;Loja;Loja Contoso Berlin ;Ativa;13.0;500
+230;754;Loja;Loja Contoso koln No.2 ;Ativa;25.0;500
+231;752;Loja;Loja Contoso Hofheim ;Ativa;25.0;500
+232;754;Loja;Loja Contoso koln No.1 ;Ativa;35.0;500
+233;756;Loja;Loja Contoso Landstuhl ;Ativa;21.0;500
+234;747;Loja;Loja Contoso Dusseldorf ;Ativa;24.0;500
+235;770;Loja;Loja Contoso Ramstein ;Ativa;15.0;500
+236;739;Loja;Loja Contoso Baumholder ;Ativa;28.0;500
+237;750;Loja;Loja Contoso Giebelstadt ;Ativa;15.0;500
+238;769;Loja;Loja Contoso obamberg ;Ativa;29.0;500
+239;765;Loja;Loja Contoso Munich ;Ativa;18.0;500
+240;736;Loja;Loja Contoso Amsterdam ;Ativa;26.0;680
+241;745;Loja;Loja Contoso Copenhagen ;Ativa;25.0;680
+242;773;Loja;Loja Contoso Stockholm ;Ativa;33.0;680
+243;760;Loja;Loja Contoso Madrid ;Ativa;35.0;680
+244;758;Loja;Loja Contoso Ljubljana ;Ativa;36.0;680
+245;741;Loja;Loja Contoso Bucharest ;Ativa;25.0;680
+246;740;Loja;Loja Contoso Berne ;Ativa;53.0;680
+247;780;Loja;Loja Contoso Warsaw ;Ativa;15.0;680
+248;778;Loja;Loja Contoso Valletta ;Ativa;42.0;680
+249;746;Loja;Loja Contoso Dublin ;Ativa;55.0;680
+250;737;Loja;Loja Contoso Athens ;Ativa;15.0;680
+251;728;Loja;Loja Contoso Singapore ;Ativa;27.0;480
+252;713;Loja;Loja Contoso Canberra ;Ativa;28.0;480
+253;558;Loja;Loja Contoso Sydney No.1 ;Ativa;20.0;480
+254;734;Loja;Loja Contoso Yerevan ;Ativa;15.0;480
+255;723;Loja;Loja Contoso New Delhi ;Ativa;29.0;480
+256;721;Loja;Loja Contoso Mumbai ;Ativa;35.0;480
+257;718;Loja;Loja Contoso Kolkata ;Ativa;35.0;480
+258;731;Loja;Loja Contoso Thimphu No.1 ;Ativa;35.0;480
+259;716;Loja;Loja Contoso Hong Kong No.1 ;Ativa;35.0;480
+260;730;Loja;Loja Contoso Tehran No.1 ;Ativa;35.0;480
+261;714;Loja;Loja Contoso Damascus No.1 ;Ativa;35.0;480
+262;709;Loja;Loja Contoso Bangkok No.1 ;Ativa;62.0;480
+263;764;Loja;Loja Contoso Moscow  No.1 ;Ativa;65.0;480
+264;708;Loja;Loja Contoso Ashgabat No.1 ;Ativa;68.0;480
+265;717;Loja;Loja Contoso Islamabad No.1 ;Ativa;71.0;480
+267;732;Loja;Loja Contoso Tokyo No.1 ;Ativa;68.0;480
+268;732;Loja;Loja Contoso Tokyo No.2 ;Ativa;68.0;480
+269;735;Loja;Loja Contoso Yokohama ;Ativa;77.0;480
+270;724;Loja;Loja Contoso Osaka No.1 ;Ativa;80.0;480
+271;722;Loja;Loja Contoso Nagoya ;Ativa;50.0;480
+272;725;Loja;Loja Contoso Sapporo ;Ativa;50.0;480
+273;719;Loja;Loja Contoso Kyoto ;Ativa;50.0;480
+274;726;Loja;Loja Contoso Seoul ;Ativa;50.0;480
+275;712;Loja;Loja Contoso Busan ;Ativa;50.0;480
+276;711;Loja;Loja Contoso Bishkek ;Ativa;50.0;480
+277;727;Loja;Loja Contoso Shanghai No.1 ;Ativa;95.0;480
+278;733;Loja;Loja Contoso Urumqi ;Ativa;50.0;480
+279;710;Loja;Loja Contoso Beijing ;Ativa;86.0;480
+280;715;Loja;Loja Contoso Guangzhou ;Ativa;131.0;480
+281;727;Loja;Loja Contoso Shanghai No.2 ;Ativa;95.0;480
+282;903;Loja;Loja Contoso Ottawa No.1 ;Ativa;95.0;480
+283;903;Loja;Loja Contoso Ottawa No.2 ;Ativa;95.0;480
+284;942;Loja;Loja Contoso Toronto No.1 ;Ativa;95.0;480
+285;942;Loja;Loja Contoso Toronto No.2 ;Ativa;95.0;480
+286;942;Loja;Loja Contoso Toronto No.3 ;Ativa;95.0;480
+287;881;Loja;Loja Contoso Montreal No.1 ;Ativa;95.0;480
+288;881;Loja;Loja Contoso Montreal No.2 ;Ativa;95.0;480
+289;562;Loja;Loja Contoso Vancouver  No.1 ;Ativa;95.0;480
+290;562;Loja;Loja Contoso Vancouver  No.2 ;Ativa;95.0;480
+291;598;Loja;Loja Contoso Calgary  ;Ativa;95.0;480
+292;731;Loja;Loja Contoso Thimphu No.2 ;Ativa;95.0;480
+293;716;Loja;Loja Contoso Hong Kong No.2 ;Ativa;95.0;480
+294;730;Loja;Loja Contoso Tehran No.2 ;Ativa;95.0;480
+295;714;Loja;Loja Contoso Damascus No.2 ;Ativa;95.0;480
+296;709;Loja;Loja Contoso Bangkok No.2 ;Ativa;95.0;480
+297;764;Loja;Loja Contoso Moscow  No.2 ;Ativa;95.0;480
+298;708;Loja;Loja Contoso Ashgabat  No.2 ;Ativa;95.0;480
+299;717;Loja;Loja Contoso Islamabad  No.2 ;Ativa;95.0;480
+300;558;Loja;Loja Contoso Sydney  No.2 ;Ativa;95.0;480
+301;724;Loja;Loja Contoso Osaka No.2 ;Ativa;95.0;480
+302;729;Loja;Loja Contoso Taipei  ;Ativa;95.0;480
+303;757;Loja;Loja Contoso Lisbon ;Ativa;95.0;480
+304;772;Loja;Loja Contoso Saint Petersburg ;Ativa;95.0;480
+305;768;Loja;Loja Contoso Nizhny Novgorod ;Ativa;95.0;480
+12;893;Loja;Loja Contoso North Bend ;Inativa;19.0;455
+19;812;Loja;Loja Contoso Cheney ;Inativa;19.0;455
+29;927;Loja;Loja Contoso Sedalia ;Inativa;47.0;1125
+48;878;Loja;Loja Contoso Milwaukee No.2 ;Inativa;25.0;700
+62;934;Loja;Loja Contoso Stoughton ;Inativa;17.0;462
+84;851;Loja;Loja Contoso Humble ;Inativa;22.0;500
+112;857;Loja;Loja Contoso Key West ;Inativa;19.0;455
+119;805;Loja;Loja Contoso Buffalo ;Inativa;19.0;455
+129;943;Loja;Loja Contoso Trenton No.2 ;Inativa;47.0;1125
+148;952;Loja;Loja Contoso Worcester No.2 ;Inativa;25.0;700
+162;909;Loja;Loja Contoso Pittsfield ;Inativa;17.0;462
+184;783;Loja;Loja Contoso Alexandria ;Inativa;22.0;500
+199;800;Online;Loja Contoso North America Online ;Ativa;325.0;500
+200;894;Catalogo;Loja Contoso Catalog ;Ativa;120.0;462
+306;586;Online;Loja Contoso Europe Online ;Ativa;7.0;1000
+307;710;Online;Loja Contoso Asia Online ;Ativa;8.0;93800
+308;693;Revendedora;Loja Contoso North America Reseller;Ativa;15.0;450
+309;529;Revendedora;Loja Contoso Europe Reseller;Ativa;12.0;551
+310;710;Revendedora;Loja Contoso Asia Reseller;Ativa;17.0;93800

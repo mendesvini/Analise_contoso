@@ -1,0 +1,29 @@
+ID Promocao;Nome Promocao;Percentual Desconto;Data Inicio;Data Termino
+1;Sem desconto;0.0;2017-01-01;2020-12-31
+2;Promoção de Primavera Americana;0.05;2017-01-01;2017-03-31
+3;Promoção Volta às Aulas Americanas;0.1;2017-07-01;2017-09-30
+4;Promoção Férias Escolares Americanas;0.2;2017-11-01;2017-12-31
+5;Promoção Férias Asiáticas;0.15;2017-11-01;2018-01-31
+6;Promoção de Primavera Asiática;0.2;2017-02-01;2017-04-30
+7;Promoção de Verão Asiático;0.1;2017-05-01;2017-06-30
+8;Promoção de Primavera Europeia;0.07;2017-02-01;2017-04-30
+9;Promoção Volta às Aulas Europeias;0.1;2017-08-01;2017-09-30
+10;Promoção de Férias Europeias;0.2;2017-10-01;2018-01-31
+11;Promoção de Primavera Americana;0.05;2018-01-01;2018-03-31
+12;Promoção Volta às Aulas Americanas;0.1;2018-07-01;2018-09-30
+13;Promoção Férias Escolares Americanas;0.2;2018-11-01;2018-12-31
+14;Promoção Férias Asiáticas;0.15;2018-11-01;2019-01-31
+15;Promoção de Primavera Asiática;0.2;2018-02-01;2018-04-30
+16;Promoção de Verão Asiático;0.1;2018-05-01;2018-06-30
+17;Promoção de Primavera Europeia;0.07;2018-02-01;2018-04-30
+18;Promoção Volta às Aulas Europeias;0.1;2018-08-01;2018-09-30
+19;Promoção de Férias Europeias;0.2;2018-10-01;2019-01-31
+20;Promoção de Primavera Americana;0.05;2019-01-01;2020-03-31
+21;Promoção Volta às Aulas Americanas;0.1;2019-07-01;2019-09-30
+22;Promoção Férias Escolares Americanas;0.2;2019-11-01;2019-12-31
+23;Promoção Férias Asiáticas;0.15;2019-11-01;2020-01-31
+24;Promoção de Primavera Asiática;0.2;2019-02-01;2019-04-30
+25;Promoção de Verão Asiático;0.1;2019-05-01;2019-06-30
+26;Promoção de Primavera Europeia;0.07;2019-02-01;2019-04-30
+27;Promoção Volta às Aulas Europeias;0.1;2019-08-01;2019-09-30
+28;Promoção de Férias Europeias;0.2;2019-10-01;2020-01-31
